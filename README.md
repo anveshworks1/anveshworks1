@@ -1,4 +1,4 @@
-## Hi , I'm Anvesh Singh Chauhan
+## Hi👋, I'm Anvesh Singh Chauhan
 
 <!--
 **anveshworks1/anveshworks1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
